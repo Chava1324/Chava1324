@@ -3,7 +3,7 @@
 <p align="center">Software empresarial · Asistentes con IA · Automatización · Sistemas industriales</p>
 
 <p align="center">
-  <a href="https://github.com/Chava1324/Chava1324/raw/refs/heads/main/cv/CV_Heriberto_Salvador.pdf"><img src="https://img.shields.io/badge/Descargar_CV-PDF-2563EB?style=for-the-badge&amp;logo=readme&amp;logoColor=white" alt="Descargar mi CV en PDF" /></a>
+  <a href="https://github.com/Chava1324/Chava1324/raw/refs/heads/main/cv/Heriberto Salvador Hernández García_CV.pdf"><img src="https://img.shields.io/badge/Descargar_CV-PDF-2563EB?style=for-the-badge&amp;logo=readme&amp;logoColor=white" alt="Descargar mi CV en PDF" /></a>
   <a href="mailto:salvadorhdz1324@gmail.com"><img src="https://img.shields.io/badge/Hablemos-Email-0F766E?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Contactar por correo" /></a>
 </p>
 
